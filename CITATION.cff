@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this analysis and the original Anthropic catalog entry separately."
+title: "Six Adams and Claude Conjectures 103 — How many records must carry all three candidates?"
+authors:
+  - family-names: "McMurray"
+    given-names: "Rusty Williams"
+version: "1.0.0"
+type: software
+abstract: "A conditional counting argument and reproducible audit of the published SMC7, SMC8 and kleisin-like detection totals. This independent work includes exact enumeration and numerical search traces."
+keywords:
+  - SMC proteins
+  - co-occurrence
+  - partial identification
+  - EukProt

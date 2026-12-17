@@ -1,0 +1,5 @@
+arm,individual_hits,individual_runs,pooled_hits,pooled_runs,first_pooled_tables,first_pooled_k_values
+adams,900,1152,192,192,104,9
+ten_percent,772,1152,192,192,100,9
+uniform,1117,1152,192,192,92,9
+neutral,531,1152,189,192,110,9

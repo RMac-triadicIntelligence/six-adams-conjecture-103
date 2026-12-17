@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 380" width="1060" height="380" role="img" aria-labelledby="title desc"><title id="title">One possible allocation with the smallest overlap</title><desc id="desc">Of 44 records, 36 are pairs and 28 are K positive. With eight K calls in singletons, 20 are in pairs. The nine largest genus labels cover only 19 records.</desc>
+<rect x="0" y="0" width="1060" height="380" rx="15" fill="#f1f6f7"/>
+<text x="36" y="39" fill="#006c61" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start">MINIMUM OVERLAP    /    SHARED ROSTER ASSUMED</text>
+<text x="36" y="83" fill="#123249" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" text-anchor="start">How 28 bridge calls fit into 44 records</text>
+<text x="439.5" y="128" fill="#123249" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle">36 paired SMC records</text>
+<rect x="36.0" y="140" width="807.0" height="4" rx="0" fill="#123249"/>
+<text x="934.5" y="128" fill="#526779" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle">8 singletons</text>
+<rect x="846.0" y="140" width="177.0" height="4" rx="0" fill="#526779"/>
+<rect x="36.0" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="58.5" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="81.0" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="103.5" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="126.0" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="148.5" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="171.0" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="193.5" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="216.0" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="238.5" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="261.0" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="283.5" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="306.0" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="328.5" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="351.0" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="373.5" y="152" width="19.5" height="54" rx="3" fill="#cadae1"/>
+<rect x="396.0" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="418.5" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="441.0" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="463.5" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="486.0" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="508.5" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="531.0" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="553.5" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="576.0" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="598.5" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="621.0" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="643.5" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="666.0" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="688.5" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="711.0" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="733.5" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="756.0" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="778.5" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="801.0" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="823.5" y="152" width="19.5" height="54" rx="3" fill="#006c61"/>
+<rect x="846.0" y="152" width="19.5" height="54" rx="3" fill="#965016"/>
+<rect x="868.5" y="152" width="19.5" height="54" rx="3" fill="#965016"/>
+<rect x="891.0" y="152" width="19.5" height="54" rx="3" fill="#965016"/>
+<rect x="913.5" y="152" width="19.5" height="54" rx="3" fill="#965016"/>
+<rect x="936.0" y="152" width="19.5" height="54" rx="3" fill="#965016"/>
+<rect x="958.5" y="152" width="19.5" height="54" rx="3" fill="#965016"/>
+<rect x="981.0" y="152" width="19.5" height="54" rx="3" fill="#965016"/>
+<rect x="1003.5" y="152" width="19.5" height="54" rx="3" fill="#965016"/>
+<text x="214.5" y="236" fill="#123249" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle">16 pairs without K</text>
+<text x="619.5" y="236" fill="#006c61" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle">20 pairs with K</text>
+<text x="934.5" y="236" fill="#8a4311" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle">8 with K</text>
+<rect x="36" y="262" width="987" height="1" rx="0" fill="#bbced5"/>
+<text x="36" y="300" fill="#123249" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start">Why at least 10 genus labels?</text>
+<text x="36" y="333" fill="#123249" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start">The nine largest labels hold 6 + 3 + 2 + 2 + 2 + 1 + 1 + 1 + 1 = 19 records.</text>
+<text x="36" y="361" fill="#415c71" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Each block represents one record. This example leaves individual IDs unassigned.</text>
+</svg>
